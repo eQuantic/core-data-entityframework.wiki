@@ -1,0 +1,1 @@
+# eQuantic.Core.Data.EntityFramework
